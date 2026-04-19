@@ -1,0 +1,16 @@
+**/__pycache__/
+__pycache__/
+*.log
+**/*.log
+build/
+*.egg-info/
+dist/
+roofline_log/
+*.pt
+*.sqlite
+*.nsys-rep
+*.qdstrm
+*.pdf
+*.trace.json
+abstracts.txt
+datas
